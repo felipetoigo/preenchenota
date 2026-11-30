@@ -1,0 +1,27 @@
+/* Site público do PreencheNota NFS-e (GitHub Pages): mesmas cores da extensão, sem fonte externa. */
+:root {
+  --tinta: #17191c; --cinza: #5d636e; --linha: rgb(23 25 28 / .12);
+  --fundo: #fff; --fundo-alt: #f5f6f8; --acao: #1e3a8a; --acao-tinta: #eef2fb;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--tinta); background: var(--fundo); }
+a { color: var(--acao); text-underline-offset: 3px; }
+header, main, footer { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+header { display: flex; align-items: center; gap: 12px; padding-top: 28px; padding-bottom: 20px; border-bottom: 1px solid var(--linha); }
+header img { width: 36px; height: 36px; }
+header a { color: inherit; text-decoration: none; font-weight: 600; font-size: 18px; }
+header a span { font-weight: 400; color: var(--acao); }
+nav { margin-left: auto; display: flex; gap: 16px; font-size: 14px; }
+nav a { font-weight: 400; font-size: 14px; color: var(--cinza); }
+main { padding-top: 28px; padding-bottom: 40px; }
+h1 { font-size: 28px; line-height: 1.25; margin: 0 0 8px; }
+h2 { font-size: 19px; margin: 32px 0 8px; }
+p, li { max-width: 70ch; }
+.sub { color: var(--cinza); margin-top: 0; }
+.destaque { background: var(--acao-tinta); border-radius: 10px; padding: 14px 18px; }
+.botao { display: inline-block; background: var(--acao); color: #fff; text-decoration: none; padding: 10px 18px; border-radius: 8px; font-weight: 500; }
+table { border-collapse: collapse; width: 100%; font-size: 15px; }
+th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--linha); }
+th { background: var(--fundo-alt); font-weight: 600; }
+footer { padding-top: 16px; padding-bottom: 40px; border-top: 1px solid var(--linha); font-size: 14px; color: var(--cinza); }
+@media (max-width: 560px) { header { flex-wrap: wrap; } nav { margin-left: 0; width: 100%; } }
